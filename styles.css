@@ -1,0 +1,78 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+  color: #333;
+}
+
+/* Header Styles */
+header {
+  background-color: #4CAF50;
+  color: white;
+  padding: 20px 0;
+}
+
+header h1 {
+  text-align: center;
+  font-size: 2.5em;
+}
+
+header p {
+  text-align: center;
+  font-size: 1.2em;
+  margin-top: 10px;
+}
+
+/* Section Styles */
+section {
+  padding: 40px 20px;
+}
+
+#museum-info h2,
+#chatbot-section h2 {
+  font-size: 2em;
+  color: #4CAF50;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#museum-info ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+#museum-info li {
+  font-size: 1.1em;
+  margin-bottom: 10px;
+}
+
+#chatbot-section p {
+  font-size: 1.1em;
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* Botpress Chatbot */
+#botpress-chatbot {
+  width: 100%;
+  height: 500px;
+  margin-top: 20px;
+}
+
+/* Footer Styles */
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+footer p {
+  font-size: 1em;
+}
